@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+    <h1>🎵 Music Player</h1>
+
+    <h2 id="song-title">Song 1</h2>
+
+    <audio id="audio">
+        <source src="song1.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="buttons">
+        <button onclick="prevSong()">⏮ Prev</button>
+        <button onclick="playPause()">▶ Play</button>
+        <button onclick="nextSong()">⏭ Next</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
